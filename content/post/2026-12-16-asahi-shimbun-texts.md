@@ -1,5 +1,5 @@
 ---
-title: "Texts in the 1935 Asahi Shinbun film"
+title: "Texts in the 1935 Asahi Shinbun film Budo"
 date: 2026-12-16T12:00:00+01:00
 tags: [ "aikido" ]
 fontLink: "https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Noto+Sans+JP:wght@400;700&display=swap"
@@ -9,7 +9,7 @@ imageAlign: "left"
 newTabLinks: true
 ---
 
-A look at the texts in the 1935 Asahi Shinbun film
+A look at the texts in the 1935 Asahi Shinbun film Budo
 
 <!--more-->
 
@@ -50,7 +50,7 @@ attr=""
 |--------|----------------|---------------------------|-----------------------------|
 | Right  | 製作           | *seisaku*                 | Production                  |
 | Centre | 大阪朝日新聞社 | *Ōsaka Asahi Shinbun-sha* | Osaka Asahi Shimbun Company |
-| Left   | 監督 久琢磨    | *kantoku Hisa Takuma*     | Director: Hisa Takuma       |
+| Left   | 監督 久琢磨    | *kantoku Hisa Takuma*     | Director: [Hisa Takuma](https://en.wikipedia.org/wiki/Takuma_Hisa)       |
 
 ### [00:26](https://www.youtube.com/watch?v=Clz8ZEMbF3Q&t=26s)
 
