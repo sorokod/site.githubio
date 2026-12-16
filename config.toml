@@ -23,6 +23,9 @@ publishDir = "../sorokod.github.io"
   noClasses = false
   guessSyntax = true
 
+[markup.goldmark.renderer]
+  unsafe = true
+
 [[menu.main]]
     name = "Blog"
     url = ""

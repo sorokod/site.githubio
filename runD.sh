@@ -1,3 +1,4 @@
 #!/bin/bash
 
-hugo server -D
+# -F --buildFuture allows to preview posts with a future date
+hugo server -D -F

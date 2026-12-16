@@ -1,0 +1,10 @@
+{{- /* Inlines static/img/<name>.svg into the page, so its <style>, <script>
+       and hover effects work. Usage: {{< svg "file.svg" >}} */ -}}
+{{- $path := printf "static/img/%s" (.Get 0) -}}
+{{- if not (fileExists $path) -}}
+  {{- errorf "svg shortcode: %s not found (%s)" $path .Position -}}
+{{- end -}}
+<div class="inline-svg">
+<style>.inline-svg svg{display:block;max-width:100%;height:auto}</style>
+{{ readFile $path | safeHTML }}
+</div>

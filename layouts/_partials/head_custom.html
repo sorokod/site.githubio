@@ -1,0 +1,29 @@
+{{- /* Per-page fonts and image alignment, set in front matter:
+  fontLink:       stylesheet URL, e.g. a Google Fonts css2 link
+  fontFamily:     font-family for the post body
+  codeFontFamily: font-family for code blocks (the transcription/translation callouts)
+  imageAlign:     "left" or "right" to align the post's images instead of centring them */ -}}
+{{- with .Params.fontLink }}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{{ . }}">
+{{- end }}
+{{- if or .Params.fontFamily .Params.codeFontFamily .Params.imageAlign }}
+<style>
+{{- with .Params.fontFamily }}
+  article.blog-post { font-family: {{ . | safeCSS }}; }
+{{- end }}
+{{- with .Params.codeFontFamily }}
+  article.blog-post pre, article.blog-post code { font-family: {{ . | safeCSS }}; }
+{{- end }}
+{{- with .Params.imageAlign }}
+  {{- if eq . "left" }}
+  article.blog-post img { margin-left: 0; margin-right: auto; }
+  {{- else if eq . "right" }}
+  article.blog-post img { margin-left: auto; margin-right: 0; }
+  {{- else }}
+  {{- errorf "imageAlign must be \"left\" or \"right\", got %q in %s" . $.File.Path }}
+  {{- end }}
+{{- end }}
+</style>
+{{- end }}

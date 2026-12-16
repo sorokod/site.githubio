@@ -14,7 +14,6 @@ of what's available.
 
 <!--more-->
 
-</p>
 #### Definitions
 
 Some definitions are in order. I put "collection" in double quotes because from my practical perspective a collection is 

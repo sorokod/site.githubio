@@ -48,7 +48,6 @@ sealed class Result<out T> {
     data class Err(val exception: Exception, val msg): Result<Nothing>()
 }
 {{</ highlight>}}
-</p>
 
 For better ergonomics, we can also provide default values in `Err` constructor:
 

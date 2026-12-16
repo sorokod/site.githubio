@@ -40,7 +40,6 @@ a level-39ner.
 ```
 
 
-<br/>
 #### Optimizations
 
 The following optimizations, listed in the order of their impact, are used.
