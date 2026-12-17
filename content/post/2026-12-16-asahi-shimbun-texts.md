@@ -77,7 +77,7 @@ attr=""
 
 **Title column on the right:** 静座 (seiza), "proper sitting".
 
-**Next two columns:** poem 2 in *Budo Renshu* 
+**Next two columns:** poem 2 in [Budo Renshu](https://en.wikipedia.org/wiki/Budo_Renshu) 
 
 {{< callout light>}}
 ```
